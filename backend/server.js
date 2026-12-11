@@ -7,8 +7,15 @@ const app = express();
 // Middleware
 app.use(cors({
     origin: [
+        
+app.use(cors({
+    origin: [
         "http://localhost:5173",
-        "https://cleanwave-website.vercel.app"
+        "https://cleanwave-website.vercel.app",
+        "https://clean-wave-full-stack.vercel.app"
+    ]
+}));
+
     ]
 }));
 app.use(express.json());
